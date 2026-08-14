@@ -1,0 +1,7 @@
+# Relentless loop transient state (project-scoped, not plugin-scoped)
+.relentless/state.json
+
+# Standard ignores
+.DS_Store
+*.swp
+*.swo

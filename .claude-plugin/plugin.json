@@ -1,0 +1,11 @@
+{
+  "name": "relentless-dev",
+  "version": "0.1.0",
+  "description": "Autonomous development loop: build → test → secure → expand → repeat until exhaustive quality",
+  "author": {
+    "name": "User",
+    "email": "user@example.com"
+  },
+  "license": "MIT",
+  "keywords": ["autonomous", "loop", "testing", "security", "expansion"]
+}
